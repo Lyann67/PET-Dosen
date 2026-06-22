@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PET Dosen Großhandel</title>
+
+<style>
+:root{
+    --blue-light:#eaf8ff;
+    --blue:#8fd6ff;
+    --blue-dark:#4fb8ff;
+    --text:#333333;
+    --white:#ffffff;
+    --shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    color:var(--text);
+    line-height:1.7;
+}
+
+header{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+    background:linear-gradient(135deg,var(--blue-light),#ffffff);
+}
+
+.hero{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:var(--blue-dark);
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#2fa8f8;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:60px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:var(--shadow);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.applications{
+    background:var(--blue-light);
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.gallery img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:18px;
+    box-shadow:var(--shadow);
+}
+
+.shop{
+    background:#f9fcff;
+}
+
+.shop-info{
+    text-align:center;
+    max-width:800px;
+    margin:0 auto 50px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.product{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    transition:0.3s;
+}
+
+.product:hover{
+    transform:translateY(-5px);
+}
+
+.product img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-content{
+    padding:25px;
+}
+
+.product-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#1a87cf;
+    font-size:1.6rem;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.small-text{
+    font-size:0.9rem;
+    color:#666;
+}
+
+.buy-btn{
+    width:100%;
+    border:none;
+    background:var(--blue-dark);
+    color:white;
+    padding:14px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:1rem;
+    transition:0.3s;
+}
+
+.buy-btn:hover{
+    background:#2fa8f8;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    padding:40px;
+    background:white;
+    border-radius:18px;
+    box-shadow:var(--shadow);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:var(--blue-light);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.section-title{
+    font-size:2rem;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>PET Dosen Großhandel</h1>
+        <p>
+            Hochwertige PET-Dosen für Lebensmittel, Nahrungsergänzung,
+            Kosmetik und industrielle Anwendungen. Transparent,
+            leicht, bruchsicher und zu 100 % recyclingfähig.
+        </p>
+
+        <a href="#shop" class="btn">Zum Shop</a>
+    </div>
+</header>
+
+<section>
+    <h2 class="section-title">Was sind PET-Dosen?</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Material</h3>
+            <p>
+                PET steht für Polyethylenterephthalat. Das Material ist
+                besonders leicht, stabil und transparent. Es wird weltweit
+                für hochwertige Verpackungslösungen eingesetzt.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Vorteile</h3>
+            <p>
+                PET-Dosen sind bruchsicher, lebensmittelecht,
+                kosteneffizient und bieten eine hervorragende
+                Produktpräsentation durch ihre Transparenz.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Nachhaltigkeit</h3>
+            <p>
+                Moderne PET-Verpackungen können recycelt und wiederverwertet
+                werden. Dadurch leisten sie einen wichtigen Beitrag zur
+                Kreislaufwirtschaft.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="applications">
+    <h2 class="section-title">Applikationssektoren</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Lebensmittelindustrie</h3>
+            <p>
+                Verpackung von Süßwaren, Gewürzen, Nüssen, Trockenfrüchten,
+                Proteinpulvern und Nahrungsergänzungsmitteln.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Getränke & Pulver</h3>
+            <p>
+                Ideal für Getränkepulver, Instant-Produkte,
+                Nahrungsergänzungen und funktionelle Mischungen.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Kosmetik</h3>
+            <p>
+                Aufbewahrung von Badezusätzen, Cremes, Pulvern,
+                Peelings und weiteren Kosmetikprodukten.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Industrie</h3>
+            <p>
+                Geeignet für Granulate, Kleinteile,
+                technische Komponenten und Spezialprodukte.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">PET-Dosen Galerie</h2>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=1200"
+             alt="PET Dose">
+
+        <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=1200"
+             alt="Verpackung">
+
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200"
+             alt="PET Behälter">
+
+        <img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=1200"
+             alt="PET Verpackung">
+
+    </div>
+</section>
+
+<section id="shop" class="shop">
+
+    <h2 class="section-title">Shop</h2>
+
+    <div class="shop-info">
+        <h3>Großhandelsverkauf</h3>
+        <p>
+            Alle PET-Dosen werden ausschließlich in Verpackungseinheiten
+            von 50 Stück verkauft.
+        </p>
+
+        <p>
+            Preis pro Dose: <strong>0,20 €</strong><br>
+            Preis pro Karton (50 Stück): <strong>10,00 €</strong>
+        </p>
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200" alt="">
+            <div class="product-content">
+                <h3>PET Dose Compact 250 ml</h3>
+                <p>Perfekt für Gewürze und Nahrungsergänzung.</p>
+                <p class="small-text">50 Stück pro Karton</p>
+                <div class="price">10,00 €</div>
+                <button class="buy-btn">50 Stück bestellen</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?w=1200" alt="">
+            <div class="product-content">
+                <h3>PET Dose Standard 500 ml</h3>
+                <p>Universelle Lösung für Lebensmittel.</p>
+                <p class="small-text">50 Stück pro Karton</p>
+                <div class="price">10,00 €</div>
+                <button class="buy-btn">50 Stück bestellen</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?w=1200" alt="">
+            <div class="product-content">
+                <h3>PET Dose Premium 750 ml</h3>
+                <p>Mehr Volumen für größere Produkte.</p>
+                <p class="small-text">50 Stück pro Karton</p>
+                <div class="price">10,00 €</div>
+                <button class="buy-btn">50 Stück bestellen</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200" alt="">
+            <div class="product-content">
+                <h3>PET Dose Industrial 1000 ml</h3>
+                <p>Für Industrie und Großabfüllungen.</p>
+                <p class="small-text">50 Stück pro Karton</p>
+                <div class="price">10,00 €</div>
+                <button class="buy-btn">50 Stück bestellen</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact">
+
+    <h2 class="section-title">Anfrage & Kontakt</h2>
+
+    <div class="contact-box">
+
+        <h3>Individuelle Angebote</h3>
+
+        <p>
+            Sie benötigen größere Mengen oder individuelle PET-Dosen?
+            Kontaktieren Sie uns für ein persönliches Angebot.
+        </p>
+
+        <br>
+
+        <p>
+            📧 info@petdosen.de<br>
+            📞 +49 123 4567890
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 PET Dosen Großhandel | Transparente Verpackungslösungen</p>
+</footer>
+
+</body>
+</html>
